@@ -1,0 +1,43 @@
+[window]
+opacity = 0.9
+decorations = "full"
+
+[window.padding]
+x = 8
+y = 8
+
+[font]
+size = 14.0
+
+[font.normal]
+family = "Agave Nerd Font"
+style = "Regular"
+
+[colors.primary]
+background = "#333333"
+foreground = "#ffffff"
+
+
+[colors.normal]
+black   = "#c0c0c0"
+red     = "#aa0000"
+green   = "#00aa00"
+yellow  = "#aa5500"
+blue    = "#0000aa"
+magenta = "#aa00aa"
+cyan    = "#00aaaa"
+white   = "#333333"
+
+[colors.bright]
+black   = "#e0e0e0"
+red     = "#ff5555"
+green   = "#55ff55"
+yellow  = "#ffff55"
+blue    = "#5555ff"
+magenta = "#ff55ff"
+cyan    = "#55ffff"
+white   = "#111111"
+
+[cursor]
+# Form des Cursors: "Block", "Underline" oder "Beam"
+style= {shape = "Beam", blinking = "On"}

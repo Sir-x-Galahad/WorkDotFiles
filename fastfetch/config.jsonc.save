@@ -1,0 +1,92 @@
+
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "auto",
+"source": "~/.config/fastfetch/logo/mylogo.txt",
+"width": 65,
+"height": 35,
+"padding": {
+        "top": 0,
+        "left": 0,
+        "right": 2
+    },
+    "color": {
+        "1": "#00ff88",
+        "2": "#ff0055"
+    }
+},
+    "display": {
+        "separator": "  ├─ "
+    },
+    "modules": [
+        "break",
+        {
+            "type": "os",
+            "key": " ",
+            "keyColor": "118"
+        },
+        {
+            "type": "kernel",
+            "key": " ",
+            "keyColor": "75"
+        },
+        {
+            "type": "uptime",
+            "key": "⏱",
+            "keyColor": "208"
+        },
+        {
+            "type": "shell",
+            "key": " ",
+            "keyColor": "81"
+        },
+        {
+            "type": "terminal",
+            "key": " ",
+            "keyColor": "213"
+        },
+        {
+            "type": "wm",
+            "key": "󰖲",
+            "keyColor": "141"
+        },
+        "break",
+        {
+            "type": "cpu",
+            "key": "﬙",
+            "keyColor": "196"
+        },
+        {
+            "type": "gpu",
+            "key": "󰍳",
+            "keyColor": "51"
+        },
+        {
+            "type": "memory",
+            "key": "﬙",
+            "keyColor": "226"
+        },
+        {
+            "type": "disk",
+            "key": "󰉋",
+            "keyColor": "39"
+        },
+        "break",
+        {
+            "type": "host",
+            "key": "󰌢",
+            "keyColor": "162"
+        },
+        {
+            "type": "resolution",
+            "key": "󰎡",
+            "keyColor": "135"
+        },
+        {
+            "type": "colors",
+            "key": "󰏘"
+        },
+        "break"
+    ]
+}
+
